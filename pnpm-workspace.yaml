@@ -4,3 +4,7 @@ packages:
 
 minimumReleaseAge: 1440
 minimumReleaseAgeStrict: true
+
+overrides:
+  minimatch: 11.0.25
+  semver: 7.8.6
